@@ -1,0 +1,27 @@
+# 系统配置
+system:
+  name: "图书管理系统"
+  version: "1.0.0"
+  
+# 数据库配置
+database:
+  path: "data/library.db"
+  
+# 安全配置
+security:
+  password_salt: "library-system-salt-2024"
+  session_timeout: 30  # 分钟
+  
+# 借阅规则
+borrow:
+  default_days: 30
+  max_books_per_user: 5
+  allow_renew: true
+  renew_days: 7
+  max_renew_times: 2
+  
+# 超期设置
+overdue:
+  enable_fine: true
+  fine_per_day: 0.5
+  max_fine: 50.0
